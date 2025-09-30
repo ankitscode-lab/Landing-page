@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-image: url(Assets/Back-Ground.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;;
+}
+
+nav{
+    padding: 30px 50px;
+    height: 80px;
+    width: 100%;
+    /* background-color: green; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto; 
+
+}
+.nav-1{
+    display: flex;
+    gap: 30px;
+}
+.nav-1 a{
+    text-decoration: none;
+    color: black;
+    padding-left: 20px;
+
+}
+.nav-2 img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+}
+
+.content{
+    height: 65vh;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.content h1{
+    font-size: 70px;
+    margin-bottom: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+}
+.content h4{
+    font-size: 15px;
+    margin-bottom: 10px;
+
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto; 
+}
+button{
+    margin-top: 20px;
+    width: 120px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-family: "Montserrat", sans-serif;
+    letter-spacing: 2px;
+    border-radius: 7px;
+    transition: transform ease-in 0.2s 0.1s;
+    cursor: pointer;
+
+}
+button:hover{
+    transform: scale(1.1);
+}
+.footer{
+     font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto; 
+     height: 70px;
+    width: 100%;
+    
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer h4{
+    font-size: 12px;
+}
+
+.img img{
+    width: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
